@@ -13,7 +13,8 @@
     },
     {
         "package": "asar",
-        "url": "https://github.com/nmfs-ost/asar"
+        "url": "https://github.com/nmfs-ost/asar",
+        "branch": "*release"
     },
     {
         "package": "bayesdfa",
@@ -29,7 +30,8 @@
     },
     {
         "package": "FIMS",
-        "url": "https://github.com/noaa-fims/fims"
+        "url": "https://github.com/noaa-fims/fims",
+        "branch": "*release"
     },
     {
         "package": "FishEconProdOutput",
@@ -42,6 +44,10 @@
     {
         "package": "ghactions4r",
         "url": "https://github.com/nmfs-ost/ghactions4r"
+    },
+    {
+        "package": "fishprior",
+        "url": "https://github.com/NOAA-FIMS/fishprior"
     },
     {
         "package": "ghBackup",
@@ -76,10 +82,6 @@
         "url": "https://github.com/James-Thorson-NOAA/phylosem"
     },
     {
-        "package": "r4MAS",
-        "url": "https://github.com/NOAA-FIMS/r4MAS"
-    },
-    {
         "package": "Rpath",
         "url": "https://github.com/NOAA-EDAB/Rpath"
     },
@@ -105,7 +107,8 @@
     },
     {
         "package": "stockplotr",
-        "url": "https://github.com/nmfs-ost/stockplotr"
+        "url": "https://github.com/nmfs-ost/stockplotr",
+        "branch": "*release"
     },
     {
         "package": "SPoRC",
@@ -122,7 +125,12 @@
     {
         "package": "FishSET",
         "url": "https://github.com/noaa-nwfsc/FishSET"
+    },
+    {
+        "package": "swfscDAS",
+        "url": "https://github.com/SWFSC/swfscDAS"
     }
+    
 ]
 
 
